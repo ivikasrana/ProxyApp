@@ -1,0 +1,13 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+
+# local notes
+PROJECT_MEMORY.md
+PROJECT_LOG.md
+*.keystore
+*.jks
+# nested upstream git metadata of the vendored hev-socks5-tunnel
+.git-upstream
